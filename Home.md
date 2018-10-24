@@ -7,8 +7,6 @@ Contents
 --------
 
 * [Introduction](https://github.com/Brazilian-Institute-of-Robotics/forward_looking_sonar_gazebo/wiki/Introduction)
-    * What is FLS sonar
-    * Where it is used
     * How it is simulated?
 * [Quick start](https://github.com/Brazilian-Institute-of-Robotics/forward_looking_sonar_gazebo/wiki/start)
 * [Options that can be set](https://github.com/Brazilian-Institute-of-Robotics/forward_looking_sonar_gazebo/wiki/Options)
